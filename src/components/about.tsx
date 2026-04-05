@@ -36,7 +36,7 @@ const About: React.FC = () => {
                 </div>
 
                 {/* Location Info */}
-                <div className="mt-8 bg-gradient-to-r from-amber-50 to-orange-50 rounded-lg p-8">
+                <div className="mt-8 bg-gradient-to-r from-amber-50 to-blue-50 rounded-lg p-8">
                     <h2 className="text-2xl font-bold mb-4 text-gray-800">
                         Discover Picote
                     </h2>

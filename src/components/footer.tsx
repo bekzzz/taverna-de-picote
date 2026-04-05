@@ -16,7 +16,7 @@ const Footer: React.FC<FooterProps> = ({ closeNavbarAndScrollToTop }) => {
                     <span className="text-xl text-gray-600 dark:text-gray-400">
                         © 2026{" "}
                         <Link to="/" className="hover:underline text-amber-700">
-                            Taverna de Picote
+                            À mesa em picote
                         </Link>
                         . {t("allRightsReserved")}
                     </span>

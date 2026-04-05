@@ -53,7 +53,7 @@ const Rooms: React.FC = () => {
                 {rooms.map((room) => (
                     <div key={room.id} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow duration-200">
                         {/* Room Image Placeholder */}
-                        <div className="bg-gradient-to-br from-amber-100 to-orange-100 h-48 flex items-center justify-center">
+                        <div className="bg-gradient-to-br from-amber-100 to-blue-100 h-48 flex items-center justify-center">
                             <span className="text-6xl">🛏️</span>
                         </div>
                         <div className="p-6">

@@ -52,7 +52,7 @@ const Navbar: React.FC<{
                 <div className="flex space-x-4">
                     <Link to="/" className="flex items-center space-x-3 rtl:space-x-reverse">
                         <span className="self-center text-2xl font-semibold font-sans whitespace-nowrap text-white">
-                            Taverna de Picote
+                            À mesa em picote
                         </span>
                     </Link>
                 </div>

@@ -1,6 +1,6 @@
-# Taverna de Picote
+# À mesa em picote
 
-A modern, bilingual website for Taverna de Picote - a unique weekend experience venue in Picote, Portugal, featuring comfortable accommodations and authentic Saturday dinner experiences.
+A modern, bilingual website for À mesa em picote - a unique weekend experience venue in Picote, Portugal, featuring comfortable accommodations and authentic Saturday dinner experiences.
 
 ## Features
 

@@ -18,7 +18,7 @@ const Experience: React.FC = () => {
 
             {/* Main Description */}
             <div className="max-w-4xl mx-auto mb-12">
-                <div className="bg-gradient-to-r from-amber-50 to-orange-50 rounded-lg p-8">
+                <div className="bg-gradient-to-r from-amber-50 to-blue-50 rounded-lg p-8">
                     <p className="text-lg text-gray-700 leading-relaxed">
                         {t("experienceDescription")}
                     </p>
@@ -70,7 +70,7 @@ const Experience: React.FC = () => {
                         Our Saturday dinner is more than just a meal – it's a gathering of friends, family, and travelers coming together to share stories, laughter, and incredible food.
                     </p>
                     <p className="text-lg leading-relaxed mb-4">
-                        As the sun sets over Picote, the aroma of traditional Portuguese cooking fills our taverna. Take your seat at our communal table and prepare for an evening of culinary delights.
+                        As the sun sets over Picote, the aroma of traditional Portuguese cooking fills our table. Take your seat at our communal table and prepare for an evening of culinary delights.
                     </p>
                     <p className="text-lg leading-relaxed">
                         Each dish tells a story of our region, our culture, and our passion for hospitality. From the first appetizer to the last sweet bite, you'll taste the authenticity and love that goes into every recipe.

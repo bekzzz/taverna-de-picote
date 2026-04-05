@@ -9,7 +9,7 @@ const Home: React.FC = () => {
         <div className="container mx-auto p-4">
             {/* Hero Section */}
             <div className="hero-section mb-12">
-                <div className="bg-gradient-to-r from-amber-50 to-orange-50 rounded-lg p-8 md:p-12 text-center">
+                <div className="bg-gradient-to-r from-amber-50 to-blue-50 rounded-lg p-8 md:p-12 text-center">
                     <h1 className="text-4xl md:text-5xl font-bold mb-4 text-gray-800">
                         {t("heroTitle")}
                     </h1>
@@ -73,7 +73,7 @@ const Home: React.FC = () => {
 
             {/* CTA Section */}
             <div className="mt-16 text-center">
-                <div className="bg-gradient-to-r from-amber-600 to-orange-600 rounded-lg p-8 md:p-12">
+                <div className="bg-gradient-to-r from-amber-600 to-blue-600 rounded-lg p-8 md:p-12">
                     <h2 className="text-3xl font-bold mb-4 text-white">{t("heroTitle")}</h2>
                     <p className="text-xl mb-6 text-amber-50 max-w-2xl mx-auto">
                         {t("heroSubtitle")}
